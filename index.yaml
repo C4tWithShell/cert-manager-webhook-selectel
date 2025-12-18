@@ -1,0 +1,17 @@
+apiVersion: v1
+entries:
+  cert-manager-webhook-selectel:
+  - apiVersion: v1
+    appVersion: 2.0.0
+    created: "2025-12-18T20:22:11.217829+03:00"
+    description: Selectel DNS cert-manager ACME webhook
+    digest: 7240593bf6914c6983e3dbc5cf2cf6265ddd1a95939501489ac6224d565b7261
+    maintainers:
+    - email: c4twithfish@gmail.com
+      name: C4tWithShell
+      url: https://github.com/c4twithshell
+    name: cert-manager-webhook-selectel
+    urls:
+    - cert-manager-webhook-selectel-2.0.0.tgz
+    version: 2.0.0
+generated: "2025-12-18T20:22:11.216862+03:00"
